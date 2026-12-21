@@ -4,9 +4,9 @@
 
 Rokto is a blood donation web application that connects people who need blood with donors in the same district. Donors can register, answer pending requests and manage their own, volunteers keep request statuses up to date, and admins manage users and see platform statistics.
 
-🌐 **Live Demo:** [rokto-blood-donation-plum.vercel.app](https://rokto-blood-donation-plum.vercel.app/)
+🌐 **Live Demo:** [rokto-blood-donation-plum.vercel.app](https://rokto-blood-donation-plum.vercel.app)
 
-🖥️ **Server Repository:** [add your server repo link here](https://rokto-blood-donation-backend.vercel.app/)
+🖥️ **Server Repository:** [https://rokto-blood-donation-backend.vercel.app](https://rokto-blood-donation-backend.vercel.app)
 
 ## ✨ Key Features
 
